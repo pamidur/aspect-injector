@@ -7,6 +7,10 @@ on:
         - '**'
   pull_request:
 
+permissions:
+  id-token: write   # required to request the OIDC token
+  contents: read
+
 env:
   app_release: false
   app_conf: Release
